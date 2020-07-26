@@ -8,3 +8,6 @@ https://www.cleverism.com/20-top-qualities-determine-great-employee/
 
 Qualities of Good Leader
 https://www.ccl.org/blog/characteristics-good-leader/
+
+Qualities of high potential employees
+https://blog.performyard.com/how-to-assess-high-potential-6-characteristics
