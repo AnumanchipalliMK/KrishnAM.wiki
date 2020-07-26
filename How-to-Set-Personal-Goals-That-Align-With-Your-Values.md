@@ -11,10 +11,10 @@ Avoid these 3 common goal-setting mistakes to keep your career — and your life
 
 **# Your goal isn’t supported enough**. You are more likely to succeed at your goals if you have someone serving as your coach, cheerleader, or mentor. Ask friends, family, and co-workers for their support and to hold you accountable as you work toward your goals. Revisit your goals at regular intervals to make sure you’re on track and to re-energize your efforts.
 
-How to Set Goals That You’ll Achieve
+**# How to Set Goals That You’ll Achieve**
 Here’s how to avoid these common goal-busters and instead set goals that align with your values:
 
-how-to-set-goals-Infographic-center-for-creative-leadership
+
 
 1. Reflect and take stock of exactly what your values are. There’s little motivation for success if your goals don’t connect to your values. Of course, to make this work you need to know exactly what your values are. We recommend looking at 5 areas of your life — career, self, family, community, and spirit — and consider how you are living out your values in each of those areas. Gaining this perspective will give you some ideas about what you might like to change or improve.
 
